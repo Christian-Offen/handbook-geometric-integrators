@@ -1,18 +1,23 @@
 cff-version: 1.2.0
-message: "If you use this work or related code, please cite it using the following metadata."
-title: "Solving ODEs for Nonlinear Dynamics with Symplectic and Geometric Integration"
+message: "If you use this software, please cite the work listed under preferred-citation."
+title: "NAME OF THE SOFTWARE OR REPOSITORY"
 authors:
   - family-names: "Offen"
     given-names: "Christian"
     orcid: "https://orcid.org/0000-0002-5940-8057"
     affiliation: "University of Birmingham"
-editors:
-  - family-names: "Acary"
-    given-names: "Vincent"
-type: "book"
-date-released: "2027-08"
-doi: "10.1142/14957-vol2"
-url: "https://doi.org/10.1142/14957-vol2"
-collection-title: "A WSPC Handbook of Nonlinear Dynamics, Vibrations and Acoustics: Volume II: Numeric Methods"
-publisher:
-  name: "World Scientific"
+
+preferred-citation:
+  type: "book"
+  authors:
+    - family-names: "Offen"
+      given-names: "Christian"
+  editors:
+    - family-names: "Acary"
+      given-names: "Vincent"
+  title: "Solving ODEs for Nonlinear Dynamics with Symplectic and Geometric Integration"
+  doi: "10.1142/14957-vol2"
+  url: "https://doi.org/10.1142/14957-vol2"
+  collection-title: "A WSPC Handbook of Nonlinear Dynamics, Vibrations and Acoustics: Volume II: Numeric Methods"
+  publisher:
+    name: "World Scientific"
