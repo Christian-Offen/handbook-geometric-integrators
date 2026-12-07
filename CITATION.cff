@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work or related code, please cite it using the following metadata."
+title: "Solving ODEs for Nonlinear Dynamics with Symplectic and Geometric Integration"
+authors:
+  - family-names: "Offen"
+    given-names: "C."
+editors:
+  - family-names: "Acary"
+    given-names: "V."
+type: "book"
+date-released: "2027"
+doi: "10.1142/14957-vol2"
+url: "https://doi.org/10.1142/14957-vol2"
+collection-title: "A WSPC Handbook of Nonlinear Dynamics, Vibrations and Acoustics: Volume II: Numeric Methods"
+publisher:
+  name: "World Scientific"
