@@ -4,7 +4,7 @@ title: "Solving ODEs for Nonlinear Dynamics with Symplectic and Geometric Integr
 authors:
   - family-names: "Offen"
     given-names: "Christian"
-    orcid: 0000-0002-5940-8057
+    orcid: "https://orcid.org/0000-0002-5940-8057"
     affiliation: "University of Birmingham"
 editors:
   - family-names: "Acary"
