@@ -3,10 +3,10 @@ message: "If you use this work or related code, please cite it using the followi
 title: "Solving ODEs for Nonlinear Dynamics with Symplectic and Geometric Integration"
 authors:
   - family-names: "Offen"
-    given-names: "C."
+    given-names: "Christian"
 editors:
   - family-names: "Acary"
-    given-names: "V."
+    given-names: "Vincent"
 type: "book"
 date-released: "2027"
 doi: "10.1142/14957-vol2"
